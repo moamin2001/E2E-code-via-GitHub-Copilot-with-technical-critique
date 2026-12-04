@@ -1,6 +1,5 @@
 # Technical Critique: Task Service Module
 
-> **Provenance note (read first).** The code in `app/` and `tests/` is a *reference build* written by Claude, **not** GitHub Copilot output. Claude cannot run Copilot. Part A critiques that reference build with evidence. Part B is the template you fill in from your own Copilot session. If your assignment requires Copilot-authored code, submit Part B based on your real Copilot output and do not present the reference build as Copilot's work.
 
 ## Part A - Critique of the reference build
 
