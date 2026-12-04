@@ -1,11 +1,5 @@
 # Copilot Build Script: Task Service
 
-Run these prompts **in order** in GitHub Copilot Chat (agent mode if you have it). The reference build in `app/` shows what a good result looks like. Your critique should be about what *Copilot* actually produced, so keep its raw output and log what you accepted or changed.
-
-## Before you start
-1. Create an empty repo/folder and open it in VS Code with Copilot enabled.
-2. Create `.github/copilot-instructions.md` with the context block below (this is itself something to critique: did Copilot follow it?).
-3. Commit after every prompt so you have a diff of exactly what Copilot did.
 
 ```
 Project: Task tracker REST API. Python 3.11+, type hints everywhere,
