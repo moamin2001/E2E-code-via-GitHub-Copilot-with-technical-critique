@@ -2,8 +2,6 @@
 
 A small REST API for tracking tasks. Python, Flask, pydantic v2 and SQLite, organised in three layers: models, repository and HTTP.
 
-> **Note on authorship:** this is a reference build written by Claude, not GitHub Copilot output. See `COPILOT_PROMPTS.md` to build it with Copilot and `CRITIQUE.md` for the technical critique.
-
 ## Features
 
 - Create, read, update (partial), delete and list tasks
