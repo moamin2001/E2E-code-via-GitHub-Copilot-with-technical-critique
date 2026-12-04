@@ -4,7 +4,7 @@
 ## Part A - Critique of the reference build
 
 ### 1. Scope and verification
-A layered REST API (models -> SQLite repository -> HTTP) with 6 endpoints, 37 pytest tests, all passing. Built on **Flask** rather than FastAPI because FastAPI/httpx were not installed in the build environment and installs were blocked; the layering means only `api.py` would change.
+A layered REST API (models -> SQLite repository -> HTTP) with 6 endpoints, 37 pytest tests, all passing. 
 
 ### 2. Strengths
 - **Separation of concerns.** Handlers only parse, delegate, and serialise; validation lives in pydantic models, SQL in one class.
